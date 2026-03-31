@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+<div class="logo">ExpenseFlow</div>
+<ul>
+<a href="index.html">Home</a>
+<a href="tracker.html">Tracker</a>
+<a href="analytics.html">Analytics</a>
+<a href="reports.html">Reports</a>
+<a href="about.html">About</a>
+</ul>
+</nav>
+
+<div class="container">
+
+<h1>Expense Tracker</h1>
+
+<div class="card">
+
+<input id="name" placeholder="Name">
+<input id="amount" placeholder="Amount">
+<select id="category">
+<option>Food</option>
+<option>Travel</option>
+<option>Bills</option>
+<option>Shopping</option>
+</select>
+
+<button onclick="addExpense()" class="btn">Add</button>
+
+</div>
+
+<div id="list"></div>
+
+<h2>Balance: ₹<span id="balance">0</span></h2>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
